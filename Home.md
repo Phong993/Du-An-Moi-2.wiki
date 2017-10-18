@@ -11,3 +11,14 @@
 * Annotation
 * Parameter
 * View
+
+Đối tượng | Miêu tả | Notes
+---|---|---
+*Model*| `Mô hình` | **Vừa có thể là building, cũng có thể là object**
+
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
