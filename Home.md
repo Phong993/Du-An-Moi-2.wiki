@@ -12,8 +12,10 @@
 * Parameter
 * View
 
+Để vẽ ra 1 table 
+
 Đối tượng | Miêu tả | Notes
----|---|---
+---|---|---:
 *Model*| `Mô hình` | **Vừa có thể là building, cũng có thể là object**
 
 
