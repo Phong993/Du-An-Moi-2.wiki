@@ -16,9 +16,11 @@
 
 Đối tượng | Miêu tả | Notes  
 
----|---|---
+---|---|---  
 
 Model | Mô hình | Vừa có thể là building,cũng có thể là object
+
+**Kết quả ta có là:**
 
 Đối tượng | Miêu tả | Notes
 ---|---|---
@@ -30,3 +32,8 @@ Model | Mô hình | Vừa có thể là building,cũng có thể là object
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
+
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
