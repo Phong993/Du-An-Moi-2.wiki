@@ -31,7 +31,6 @@ Model | Mô hình | Vừa có thể là building,cũng có thể là object
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| zebra stripes | are neat      |    $1 |  
 
-
-[![](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![](https://damassets.autodesk.net/content/dam/autodesk/www/products/autodesk-revit-family/responsive-center/visual-overview/images/revit-collaborative-bim-tablet-mobile-1540x800.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
