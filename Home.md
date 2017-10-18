@@ -12,10 +12,16 @@
 * Parameter
 * View
 
-Để vẽ ra 1 table 
+Để vẽ ra 1 table cần ít nhất 3 dấu gạch ngang (-) để phân chia các hearder column, nội dung từng dòng của table được cách nhau bởi dấu gạch dọc (|) với nhau như sau:  
+
+Đối tượng | Miêu tả | Notes  
+
+---|---|---
+
+Model | Mô hình | Vừa có thể là building,cũng có thể là object
 
 Đối tượng | Miêu tả | Notes
----|---|---:
+---|---|---
 *Model*| `Mô hình` | **Vừa có thể là building, cũng có thể là object**
 
 
